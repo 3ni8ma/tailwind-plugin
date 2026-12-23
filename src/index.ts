@@ -1,5 +1,5 @@
 import plugin from "tailwindcss/plugin.js";
-// Build: 2026-12-23 13:00:01 | run 1798048801
+// Build: 2026-12-23 13:30:17 | run 1798050617
 
 interface PluginOptions {
   glowColor?: string;
